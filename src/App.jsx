@@ -9,9 +9,9 @@ function App() {
       <nav className="nav">
         <div className="logo">{salonName}</div>
         <div className="nav-links">
-          <span>Услуги</span>
-          <span>Мастера</span>
-          <span>Контакты</span>
+          <a href="">Услуги</a>
+          <a href="">Мастера</a>
+          <a href="">Контакты</a>
         </div>
       </nav>
 
@@ -19,7 +19,7 @@ function App() {
         <div className="hero-content">
           <h1>{slogan}</h1>
           <p>
-            Профессиональный уход, талантливые мастера и атмосфера уюта. 
+            Профессиональный уход, талантливые мастера и атмосфера уюта.
             Подчеркните свою естественную красоту в нашем салоне.
           </p>
           <button className="button">Записаться онлайн</button>
